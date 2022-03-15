@@ -1,7 +1,7 @@
 # Use Case Template 1 :
 
 ### Use case name : Register.
-Brief description : The user have ability to register to application.
+### Brief description : The user have ability to register to application.
 Players : Admin, User, DB.
 Precondition : - - - - - - - - - - - - -
 
