@@ -9,6 +9,7 @@
 
 # Unfunctional requirements:
 
-### 1) CNEF personnel must to be the admin.
+### 
+1) CNEF personnel must to be the admin.
 2) After feeling the MCQ the client have to receive a diagram with all optional orientations.
 3) The user must receive a fastest answer from the chat : 24 hours maximum.
