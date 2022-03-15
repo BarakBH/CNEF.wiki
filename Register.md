@@ -3,7 +3,7 @@
 ### Use case name : Register.
 Brief description : The user have ability to register to application.
 
-Players : Admin, User, DB.
+Actors: Admin, User, DB.
 
 Precondition : - - - - - - - - - - - - -
 
