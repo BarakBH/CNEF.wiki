@@ -4,6 +4,7 @@
 Brief description : The user have ability to login to application.
 
 Players : Admin, User, DB.
+
 Precondition :Enter in the CNEF's application.
 
 # Basic Flow :
@@ -24,5 +25,5 @@ Precondition :Enter in the CNEF's application.
 # Exception flow : 
 User name/Password wrong.
 
-# Post Conditions : The user has been redirected to the main page
-app.
+# Post Conditions : 
+The user has been redirected to the main page app.
