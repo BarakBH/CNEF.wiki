@@ -14,7 +14,8 @@ Precondition: Logged in successfully.
 4. Click on picture of travel to subscribe/pay.
 5. Click on picture on shabbat's place to subscribe/pay.
 
-# Alternative flow : He can access to the informations in the sidebar navigation menu.
+# Alternative flow : 
+He can access to the informations in the sidebar navigation menu.
 
 # Exception flow :
  ------------------
