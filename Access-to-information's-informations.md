@@ -1,5 +1,5 @@
 # Use Case Template 3 :
-Name : Access to organization's informaions.
+## Name : Access to organization's informaions.
 
 Brief description : The user can access to CNEF's informations.
 
