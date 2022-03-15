@@ -3,7 +3,7 @@
 
 Brief description : The user have ability to login to application.
 
-Players : Admin, User, DB.
+Actors: Admin, User, DB.
 
 Precondition :Enter in the CNEF's application.
 
