@@ -1,6 +1,6 @@
 # Use Case Template 4 
 
-Name : Chat.
+## Name : Chat.
 
 Brief description : The user can chat with an admin.
 
@@ -12,7 +12,8 @@ Precondition: Logged in successfully.
 1. Click on the Chat logo.
 2. Discuss with an admin to ask a question
 
-# Alternative flow : He can access to the Chat in the sidebar navigation menu.
+# Alternative flow : 
+He can access to the Chat in the sidebar navigation menu.
 
 # Exception flow : 
 ------------------
